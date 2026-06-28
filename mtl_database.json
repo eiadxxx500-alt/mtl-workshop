@@ -1,0 +1,31 @@
+{
+  "vehicles": [
+    {
+      "id": 1782630854035,
+      "type": "fdfd",
+      "plate": "sdsd",
+      "phone": "09089098",
+      "issues": "7867",
+      "status": "تحت العمل",
+      "date": "٢٨‏/٦‏/٢٠٢٦"
+    }
+  ],
+  "invoices": [
+    {
+      "id": 1782637819544,
+      "invoiceNum": "MTL-452527",
+      "customer": "fdfd",
+      "plate": "sdsd",
+      "phone": "09089098",
+      "items": [
+        {
+          "name": "ؤسؤ",
+          "price": "12212"
+        }
+      ],
+      "amount": 12212,
+      "notes": "",
+      "date": "٢٨‏/٦‏/٢٠٢٦"
+    }
+  ]
+}
